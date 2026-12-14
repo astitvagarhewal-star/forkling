@@ -33,7 +33,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/astitva/forkling"
+    "url": "https://github.com/astitvagarhewal-star/forkling"
   },
   "dependencies": {
     "blessed": "^0.1.81",

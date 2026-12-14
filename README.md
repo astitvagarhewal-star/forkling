@@ -1,5 +1,7 @@
 # forkling
 
+![forkling banner](assets/forkling-cover.jpg)
+
 > A terminal pet that hatches in your git repo and evolves from your commit habits.
 
 Run `forkling` inside any git repository and a little ASCII creature hatches. Every
@@ -21,6 +23,12 @@ discipline  [####----------------] 20
 creativity  [#####---------------] 26
 mischief    [##------------------] 10
 ```
+
+## Showcase
+
+![forkling showcase demo](assets/forkling-showcase.gif)
+
+▶ [Watch the full 20 s showcase (MP4)](assets/forkling-showcase.mp4) — hatch → commits feed it → evolution → care.
 
 ## Install
 
